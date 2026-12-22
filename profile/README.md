@@ -1,18 +1,26 @@
 <div class="intro">
 
-**PHP.GT** is a collection of web development tools that form **[WebEngine](https://www.php.gt/webengine/)** - an ergonomic toolkit for building web applications. WebEngine follows a static-first approach: development begins using plain HTML files, with PHP introduced only when needed. Dynamic behaviour is handled through server-side DOM manipulation, mirroring well-known client-side techniques.
+**PHP.GT** is a collection of web development tools built around a simple belief: **writing software should be fun**. Together, these tools form [**WebEngine**](https://www.php.gt/webengine/), an ergonomic toolkit for building web applications that are a pleasure to write, read and maintain.
+
+Start with a plain HTML file. Introduce PHP when you need it. Bring your pages to life using the same familiar DOM techniques you'd use in the browser.
 
 > + Start with static HTML
 > + Split pages into templates and components
 > + Bind data automatically to the DOM
-> + Plain HTTP techniques for easy debugging
-> + Live-updating pages built in
+> + Debug using familiar HTTP techniques
+> + Enjoy live-updating pages out of the box
 
 </div>
 
 # Minimalist, modular, modern PHP development
 
-Web frameworks offer many features, but often come with steep learning curves or imposing rules. The motivation behind this project is the belief that what a framework can offer can be achieved by **eliminating code rather than adding more**.
+## Code is written for people
+
+There's a particular satisfaction in taking an idea, writing a few lines of code, and seeing it come to life in a web browser. That satisfaction should last throughout the lifetime of a project.
+
+Coming back to a project you haven't touched in six months should feel familiar. Opening somebody else's project for the first time should be an opportunity to explore. Adding a new feature should be an enjoyable exercise in problem solving.
+
+PHP.GT is built on the belief that much of what a framework offers can be achieved by **eliminating code rather than adding more**, leaving you with an application that's easy to understand, easy to change, and enjoyable to work on.
 
 <div class="example">
 
@@ -39,18 +47,36 @@ function do_greet(Input $input, Binder $binder):void {
 	$binder->bindData($input);
 }
 ```
+
+Even if you've never used WebEngine before, you can probably work out what this code does. That's intentional.
   
 </div>
 
 # Who is GT for?
 
-The overall aim throughout GT repositories is to provide an alternative, minimalistic approach to web development. If you're tired of working with the so called "full stack", there might be something of interest to you here.
+People who enjoy writing code.
 
-All GT repositories are designed to be inclusive to novice developers. Each repository is designed to operate independently, allowing developers to leverage individual components without necessarily needing to adopt the entire framework or possess prior knowledge of WebEngine. This modular approach not only enhances flexibility but also promotes a more focused, purpose-driven development experience.
+Whether you're learning how to build your first website or you've been developing web applications for decades, PHP.GT is designed to encourage curiosity and experimentation, and through that comes a good understanding of how things work.
 
-WebEngine itself provides a "batteries-included" default configuration and has an accessible entry point for beginners. However, its capabilities extend far beyond basic use-cases; WebEngine is robust enough to power large-scale, real-world applications serving millions of users.
+If you're just getting started, WebEngine provides a sensible set of defaults so you can concentrate on building something interesting. As your application grows, you can explore the individual tools that make it work, right down to the source code.
 
-Whether you're just starting your web development journey or seeking a new perspective on established practices, you are invited to explore WebEngine further by visiting the [quick start][webengine-quick-start] page.
+Each GT repository can be used independently. If all you need is a way to manipulate an HTML document, handle an HTTP request or query a database, you're welcome to pick up just that part.
+
+WebEngine brings everything together into a framework capable of powering anything from a personal homepage to an application serving millions of users.
+
+Have a go by following the [quick start guide](https://www.php.gt/docs/webengine/quick-start/).
+
+# A pleasure to come back to
+
+Most software spends considerably longer being maintained than it does being built.
+
+The developer who comes along to fix a bug or change how something works deserves as much consideration as the developer who started the project. Quite often, they're the same person!
+
+PHP.GT encourages applications built around familiar web standards, straightforward control flow and small, understandable pieces of functionality.
+
+You should be able to open a project, follow a request from the browser through your PHP code and back again, and understand what happens along the way.
+
+Knowing how something works gives you the confidence to change it, and that's where a lot of the fun begins.
 
 # Get to know GT
 
