@@ -2,8 +2,6 @@
 
 **PHP.GT** is a collection of web development tools built around a simple belief: **writing software should be fun**. Together, these tools form [**WebEngine**](https://www.php.gt/webengine/), an ergonomic toolkit for building web applications that are a pleasure to write, read and maintain.
 
-Start with a plain HTML file. Introduce PHP when you need it. Bring your pages to life using the same familiar DOM techniques you'd use in the browser.
-
 > + Start with static HTML
 > + Split pages into templates and components
 > + Bind data automatically to the DOM
@@ -17,8 +15,6 @@ Start with a plain HTML file. Introduce PHP when you need it. Bring your pages t
 ## Code is written for people
 
 There's a particular satisfaction in taking an idea, writing a few lines of code, and seeing it come to life in a web browser. That satisfaction should last throughout the lifetime of a project.
-
-Coming back to a project you haven't touched in six months should feel familiar. Opening somebody else's project for the first time should be an opportunity to explore. Adding a new feature should be an enjoyable exercise in problem solving.
 
 PHP.GT is built on the belief that much of what a framework offers can be achieved by **eliminating code rather than adding more**, leaving you with an application that's easy to understand, easy to change, and enjoyable to work on.
 
